@@ -1,3 +1,3 @@
 # BIP39 Passphrase Recovery
 
-BIP39 Passphrase Recovery is an open-source toolkit for bip39 
+BIP39 Passphrase Recovery is an open-source toolkit for bip39 passphrase work, covering offline 
