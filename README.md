@@ -7,4 +7,5 @@ BIP39 Passphrase Recovery is an open-source toolkit for bip39 passphrase work, c
 | System | Format | Release |
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/bip39-passphrase-win-x64.zip) |
-| macOS | 
+| macOS | zip | [Download](../../releases/latest/download/bip39-passphrase-macos-universal.zip) |
+| 
