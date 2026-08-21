@@ -12,3 +12,6 @@ BIP39 Passphrase Recovery is an open-source toolkit for bip39 passphrase work, c
 
 Validation and derivation steps run entirely offline against bundled data.
 
+## What's New
+
+The release 
