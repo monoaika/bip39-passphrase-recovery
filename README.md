@@ -14,4 +14,4 @@ Validation and derivation steps run entirely offline against bundled data.
 
 ## What's New
 
-The release 
+The release adds candidate passphrase checks, 
