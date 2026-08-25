@@ -14,4 +14,4 @@ Validation and derivation steps run entirely offline against bundled data.
 
 ## What's New
 
-The release adds candidate passphrase checks, 
+The release adds candidate passphrase checks, clearer BIP39 validation diagnostics, 
