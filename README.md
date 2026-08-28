@@ -14,4 +14,6 @@ Validation and derivation steps run entirely offline against bundled data.
 
 ## What's New
 
-The release adds candidate passphrase checks, clearer BIP39 validation diagnostics, and batch reports for consistent 
+The release adds candidate passphrase checks, clearer BIP39 validation diagnostics, and batch reports for consistent offline scanning.
+
+<img src="screenshots/bip39-passphrase-windows-8f7479.jpg" 
