@@ -20,4 +20,6 @@ The release adds candidate passphrase checks, clearer BIP39 validation diagnosti
 
 <details><summary>More screenshots</summary>
 
-<img src="screenshots/bip39-passphrase-linux-a2eabb.jpg" width="650" 
+<img src="screenshots/bip39-passphrase-linux-a2eabb.jpg" width="650" alt="bip39-passphrase Linux">
+
+<img src="screenshots/bip39-passphrase-macos-2597ba.jpg" 
