@@ -18,4 +18,6 @@ The release adds candidate passphrase checks, clearer BIP39 validation diagnosti
 
 <img src="screenshots/bip39-passphrase-windows-8f7479.jpg" width="630" alt="bip39-passphrase Windows">
 
-<details><summary>More 
+<details><summary>More screenshots</summary>
+
+<img src="screenshots/bip39-passphrase-linux-a2eabb.jpg" width="650" 
