@@ -26,4 +26,5 @@ The release adds candidate passphrase checks, clearer BIP39 validation diagnosti
 
 </details>
 
-Save each report for later 
+Save each report for later comparison and audit review.
+
