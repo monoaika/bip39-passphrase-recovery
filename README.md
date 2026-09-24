@@ -30,4 +30,4 @@ Save each report for later comparison and audit review.
 
 ## Output
 
-Provide wallet backups 
+Provide wallet backups or seed inputs, configure 
