@@ -30,4 +30,4 @@ Save each report for later comparison and audit review.
 
 ## Output
 
-Provide wallet backups or seed inputs, configure candidate passphrases, and run 
+Provide wallet backups or seed inputs, configure candidate passphrases, and run local validation to collect 
