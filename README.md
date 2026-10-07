@@ -32,4 +32,4 @@ Save each report for later comparison and audit review.
 
 Provide wallet backups or seed inputs, configure candidate passphrases, and run local validation to collect matching results.
 
-The report shows validated candidates, BIP39 status, 
+The report shows validated candidates, BIP39 status, and per-backup recovery outcomes 
