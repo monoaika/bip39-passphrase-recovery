@@ -34,3 +34,6 @@ Provide wallet backups or seed inputs, configure candidate passphrases, and run 
 
 The report shows validated candidates, BIP39 status, and per-backup recovery outcomes with concise diagnostic messages.
 
+![bip39-passphrase output summary](screenshots/bip39-passphrase-view1-18d328.jpg)
+
+Review generated 
