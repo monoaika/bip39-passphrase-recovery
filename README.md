@@ -36,4 +36,4 @@ The report shows validated candidates, BIP39 status, and per-backup recovery out
 
 ![bip39-passphrase output summary](screenshots/bip39-passphrase-view1-18d328.jpg)
 
-Review generated artifacts on a separate offline device before using them elsewhere. Clear diagnostics 
+Review generated artifacts on a separate offline device before using them elsewhere. Clear diagnostics identify malformed records without 
