@@ -38,4 +38,6 @@ The report shows validated candidates, BIP39 status, and per-backup recovery out
 
 Review generated artifacts on a separate offline device before using them elsewhere. Clear diagnostics identify malformed records without exposing full secret material.
 
-## 
+## Changelog
+
+Release notes and 
