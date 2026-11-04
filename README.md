@@ -40,4 +40,4 @@ Review generated artifacts on a separate offline device before using them elsewh
 
 ## Changelog
 
-Release notes and 
+Release notes and checksum details live in 
