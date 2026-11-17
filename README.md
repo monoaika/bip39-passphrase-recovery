@@ -40,4 +40,6 @@ Review generated artifacts on a separate offline device before using them elsewh
 
 ## Changelog
 
-Release notes and checksum details live in 
+Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHECKSUMS.md](CHECKSUMS.md).
+
+- Added 
