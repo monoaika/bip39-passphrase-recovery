@@ -43,4 +43,4 @@ Review generated artifacts on a separate offline device before using them elsewh
 Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHECKSUMS.md](CHECKSUMS.md).
 
 - Added candidate passphrase scanning with offline validation.
-- Improved 
+- Improved BIP39 format diagnostics and 
