@@ -45,4 +45,4 @@ Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHE
 - Added candidate passphrase scanning with offline validation.
 - Improved BIP39 format diagnostics and batch summaries.
 - Updated release archives and checksum manifests.
-- Keep candidate lists 
+- Keep candidate lists and output reports together 
