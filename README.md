@@ -47,4 +47,6 @@ Release notes and checksum details live in [CHANGELOG.md](CHANGELOG.md) and [CHE
 - Updated release archives and checksum manifests.
 - Keep candidate lists and output reports together for repeatable local checks.
 
-## 
+## License
+
+Released under the 
